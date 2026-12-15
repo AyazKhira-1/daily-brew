@@ -13,8 +13,10 @@ SMALL_MODEL = "openai/gpt-oss-20b"
 TOP_K = 3
 
 EXTRA_RULES = (
-    "Answer in 1–3 short sentences. Never mention KB IDs. Never offer to place, change, "
-    "cancel or refund an order yourself; only offer to connect the customer to support.\n"
+    # v1 said "Answer in 1–3 short sentences" and dropped facts (results/v1_short_rule).
+    "Be brief, but keep every time limit, storage condition and price that applies. "
+    "Never mention KB IDs. Never offer to place, change, cancel or refund an order "
+    "yourself; only offer to connect the customer to support.\n"
 )
 
 # ---------- 1. Fixed reply for order-status messages ----------

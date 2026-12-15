@@ -1,5 +1,6 @@
 # run_eval.py: runs rows 2-5 on the 15 questions and prints the comparison table.
 #   python run_eval.py          run the rows, save results/, print the table
+#   python run_eval.py 4 5      run only those rows
 #   python run_eval.py --table  only print the table from saved results
 # Row 1 comes from results_baseline.json (python baseline.py).
 import json, os, sys
@@ -46,7 +47,10 @@ if __name__ == "__main__":
     if "--table" not in sys.argv:
         os.makedirs("results", exist_ok=True)
         qs = [q.strip() for q in open("eval/questions.txt", encoding="utf-8") if q.strip()]
+        only = sys.argv[1:]
         for name, opts in ROWS.items():
+            if only and name[0] not in only:
+                continue
             rs = [with_retry(lambda q: assistant.answer(q, **opts), q) for q in qs]
             json.dump(rs, open(f"results/{name}.json", "w", encoding="utf-8"), indent=2, ensure_ascii=False)
             print("done:", name)
