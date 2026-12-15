@@ -1,0 +1,51 @@
+- id: kb-001
+  topic: storage
+  text: Keep Daily Brew cold brew refrigerated at 2–6°C. Once opened, finish within 7 days. Store coffee beans in an airtight container away from sunlight; use within 4 weeks of opening.
+- id: kb-002
+  topic: brewing
+  text: For cold brew at home, mix 1 part coarse-ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.
+- id: kb-003
+  topic: health-safety
+  text: Daily Brew products are food, not medicine. For pregnancy, heart conditions, or medication questions, advise the customer to consult their doctor. Never give medical advice.
+- id: kb-004
+  topic: orders
+  text: Orders ship in 1–2 business days. Delivery takes 3–7 business days depending on pin code. For order status, ask for the order number and hand over to the support team.
+- id: kb-005
+  topic: caffeine
+  text: One 200 ml bottle of Daily Brew cold brew has about 150 mg caffeine. One cup of our instant coffee has about 60 mg.
+- id: kb-006
+  topic: brewing
+  text: For French press, use 15 g of coarse-ground coffee with 250 ml of water just off the boil (about 93°C). Steep for 4 minutes, then press slowly and pour straight away.
+- id: kb-007
+  topic: brewing
+  text: For instant coffee, stir 1 teaspoon (about 2 g) into 150 ml of hot water or milk. For iced coffee, dissolve it in a little warm water first, then add ice and cold milk.
+- id: kb-008
+  topic: storage
+  text: Keep instant coffee in its jar with the lid tightly closed, in a cool, dry place. Always use a dry spoon. Use within 3 months of opening. Do not refrigerate it.
+- id: kb-009
+  topic: storage
+  text: Do not freeze bottled cold brew, because the bottle can crack and the taste changes. Throw it away if it smells sour, looks fizzy or the seal was broken on arrival.
+- id: kb-010
+  topic: products
+  text: Daily Brew Classic Cold Brew is sold as a pack of 6 bottles of 200 ml for ₹540 (MRP ₹600). It is unsweetened and contains only coffee and water, with no milk or preservatives.
+- id: kb-011
+  topic: products
+  text: Daily Brew coffee beans are 100% Arabica, medium roast, from Chikmagalur. A 250 g bag costs ₹399. We sell whole beans only and do not grind them.
+- id: kb-012
+  topic: products
+  text: Daily Brew Instant Coffee is a 50 g freeze-dried jar for ₹249. It makes about 25 cups and has no chicory or added sugar.
+- id: kb-013
+  topic: offers
+  text: Code BREW15 gives 15% off orders of ₹500 or more. It works once per customer and cannot be combined with any other offer.
+- id: kb-014
+  topic: shipping
+  text: Shipping is free on orders of ₹499 or more. Below that, shipping costs ₹49. Cash on delivery is available on orders up to ₹2,000 for an extra ₹30.
+- id: kb-015
+  topic: returns
+  text: Unopened products can be returned within 7 days of delivery. Opened food products cannot be returned. Approved refunds reach the original payment method in 5–7 business days.
+- id: kb-016
+  topic: returns
+  text: If a product arrives damaged, leaking or incorrect, send a photo and the order number to support within 48 hours of delivery for a free replacement or a full refund.
+- id: kb-017
+  topic: orders
+  text: An order can be cancelled or its address changed only before it ships. Share the order number with the support team to request this.
