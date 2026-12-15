@@ -1,0 +1,41 @@
+ticket_id,customer_phone,created_at,channel,message,status
+T501,9876500011,2026-11-26T11:00:00,whatsapp,where is my order??,open
+T502,9876500033,2026-11-26T12:30:00,email,"I never got my coffee, refund please",open
+T503,9876572512,2026-10-31T07:37:55,instagram,mera order kab aayega?,open
+T504,9876536500,2026-11-09T20:16:41,whatsapp,Tracking not updating since 3 days,open
+T505,9876517342,2026-11-10T08:23:54,email,Courier never called me,open
+T506,9876535093,2026-11-11T08:00:59,whatsapp,Tracking not updating since 3 days,open
+T507,9876581959,2026-11-12T02:41:24,whatsapp,Tracking not updating since 3 days,open
+T508,9876560637,2026-11-15T06:15:41,instagram,Courier never called me,open
+T509,9876574668,2026-11-15T14:50:17,email,order abhi tak nahi mila,open
+T510,9876569329,2026-11-15T23:44:37,whatsapp,Tracking not updating since 3 days,closed
+T511,9876588039,2026-11-22T08:09:01,email,Any update on my delivery?,open
+T512,9876532493,2026-11-23T05:31:10,whatsapp,Please tell me the delivery date,open
+T513,9876548434,2026-11-24T01:23:11,instagram,Please tell me the delivery date,open
+T514,9876517342,2026-11-25T08:51:36,email,order abhi tak nahi mila,open
+T515,9876510322,2026-11-25T11:07:40,email,mera order kab aayega?,open
+T516,9876546566,2026-11-25T13:19:39,instagram,"It's very late, I want a refund",open
+T517,9876530982,2026-11-25T16:10:23,email,Courier never called me,open
+T518,9876570292,2026-11-25T16:55:35,email,mera order kab aayega?,open
+T519,9876574847,2026-11-26T01:42:51,instagram,where is my order??,open
+T520,9876558800,2026-11-26T02:23:36,instagram,"It's very late, I want a refund",open
+T521,9876579131,2026-11-26T07:00:32,whatsapp,Please tell me the delivery date,closed
+T522,9876577397,2026-11-26T11:10:12,whatsapp,"It's very late, I want a refund",open
+T523,9876570381,2026-11-26T14:26:42,instagram,Any update on my delivery?,open
+T524,9876560068,2026-11-26T15:58:30,email,"It's very late, I want a refund",closed
+T525,9876506630,2026-11-26T22:39:58,whatsapp,order abhi tak nahi mila,closed
+T526,9876580173,2026-11-27T00:11:13,instagram,mera order kab aayega?,open
+T527,9876520033,2026-11-27T01:46:32,email,Please tell me the delivery date,open
+T528,9876599458,2026-11-27T03:45:55,email,"It's very late, I want a refund",closed
+T529,9876507455,2026-11-27T06:30:26,email,Any update on my delivery?,open
+T530,9876530982,2026-11-27T08:15:14,whatsapp,Courier never called me,open
+T531,9876559638,2026-11-27T13:01:47,instagram,where is my order??,open
+T532,9876507455,2026-11-27T13:10:52,email,Any update on my delivery?,open
+T533,9876585477,2026-11-27T14:09:47,whatsapp,where is my order??,closed
+T534,9876585477,2026-11-27T16:13:12,email,"It's very late, I want a refund",open
+T535,9876599999,2026-11-27T16:20:00,whatsapp,where is my parcel,open
+T536,9876556985,2026-11-27T21:06:49,email,Tracking not updating since 3 days,closed
+T537,9876510322,2026-11-27T21:15:11,email,Please tell me the delivery date,open
+T538,9876561348,2026-11-28T02:28:58,whatsapp,"It's very late, I want a refund",open
+T539,9876561348,2026-11-28T06:14:58,instagram,Courier never called me,open
+T540,9876580173,2026-11-28T07:39:23,instagram,order abhi tak nahi mila,open

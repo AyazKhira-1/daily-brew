@@ -1,7 +1,7 @@
 # assistant.py: the cheaper Brew Buddy. Builds on baseline.py.
 #   1. order_handoff(): order-status messages get a fixed reply, with no LLM call
 #   2. retrieve(): only the most relevant KB entries go into the prompt
-#   3. EXTRA_RULES: short answers, no KB IDs, no promises the bot can't keep
+#   3. EXTRA_RULES: optional brevity prompt, off by default (measured as rows 4 and 5)
 import glob, re, sys, time
 
 import yaml
@@ -89,7 +89,8 @@ def retrieve(question, k=TOP_K):
 
 
 # ---------- 3. Putting it together ----------
-def answer(question, skip=True, concise=True, model=baseline.BIG_MODEL):
+def answer(question, skip=True, concise=False, model=baseline.BIG_MODEL):
+    # Default = row 3. concise=True was measured (row 4) and gave no clear benefit.
     start = time.time()
     fixed = order_handoff(question) if skip else None
     if fixed:

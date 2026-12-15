@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Where is my order? | Daily Brew support</title>
+<style>
+  body { font: 16px/1.5 system-ui, sans-serif; margin: 0; background: #f6f5f3; color: #222; }
+  main, header div { max-width: 1060px; margin: 0 auto; padding: 0 16px; }
+  header { background: #3b2a20; color: #fff; padding: 14px 0; }
+  h1 { font-size: 20px; margin: 0; } h2 { font-size: 18px; margin: 32px 0 8px; }
+  form.search { display: flex; gap: 8px; margin-top: 24px; }
+  input, textarea { font: inherit; padding: 8px 10px; border: 1px solid #999; border-radius: 6px; box-sizing: border-box; }
+  .search input { flex: 1; min-width: 0; }
+  button { font: inherit; padding: 8px 14px; border: 1px solid #3b2a20; border-radius: 6px; background: #3b2a20; color: #fff; cursor: pointer; }
+  button.plain { background: #fff; color: #3b2a20; }
+  .card { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 14px 16px; margin: 12px 0; }
+  .scroll { overflow-x: auto; } table { border-collapse: collapse; width: 100%; background: #fff; }
+  th, td { text-align: left; padding: 8px 10px; border-bottom: 1px solid #e2e2e2; font-size: 14px; white-space: nowrap; }
+  tr.late td { background: #fdecea; }
+  .flag { background: #a61b1b; color: #fff; border-radius: 4px; padding: 1px 7px; font-size: 13px; white-space: nowrap; }
+  .muted { color: #5c5c5c; font-size: 14px; } textarea { width: 100%; min-height: 128px; margin: 8px 0; }
+  .ok { background: #e5f3e8; border-color: #8fc29a; } summary { cursor: pointer; }
+</style>
+</head>
+<body>
+{% macro order_table(rows, match="") %}
+<div class="scroll"><table>
+<tr><th>Order</th><th>Placed</th><th>Status</th><th>Customer</th><th>Phone</th><th>Items</th><th>Total</th><th>Courier / AWB</th><th>Pin code</th></tr>
+{% for o in rows %}
+<tr class="{{ 'late' if is_overdue(o) }}">
+<td>{% if match in (o.order_id, o.awb) %}<strong>{{ o.order_id }}</strong>{% else %}{{ o.order_id }}{% endif %}</td>
+<td>{{ o.created_at[:10] }}</td><td>{{ o.status }} {% if is_overdue(o) %}<span class="flag">over 7 days</span>{% endif %}</td>
+<td>{{ o.customer_name }}</td><td><a href="/?q={{ o.customer_phone }}">{{ o.customer_phone }}</a></td><td>{{ o["items"] }}</td>
+<td>₹{{ o.total }}</td><td>{{ o.courier or "–" }} {{ o.awb or "" }}</td><td>{{ o.pincode }}</td></tr>
+{% endfor %}</table></div>
+{% endmacro %}
+<header><div><h1>Where is my order?</h1></div></header>
+<main>
+<form class="search" action="/"><input name="q" value="{{ q }}" aria-label="Phone number, order ID or AWB" placeholder="Phone number, order ID or AWB"><button>Search</button></form>
+{% if q %}
+  <h2>Orders for “{{ q }}”</h2>
+  {% if orders %}
+    {% if phone in repeat %}<p><span class="flag">{{ repeat[phone] }} open tickets</span></p>{% endif %}
+    {{ order_table(orders, q|upper) }}
+  {% else %}<p class="card">No orders found. Check the number, or try the order ID or AWB.</p>{% endif %}
+{% endif %}
+
+<h2>Shipped over 7 days ago, not delivered ({{ overdue|length }})</h2>
+<p class="muted">As of {{ today.strftime("%d %b %Y") }}. Counted from the order date because the data has no shipping date, so some may be flagged a day or two early.</p>
+<details class="card" {{ "open" if not q }}><summary>Show orders</summary>{{ order_table(overdue) }}</details>
+
+<h2 id="tickets">Open tickets ({{ tickets|length }})</h2>
+{% if saved %}<p class="card ok" role="status">{{ saved }} saved and closed. This tool doesn't send messages, so make sure the reply was pasted into the customer's channel.</p>{% endif %}
+{% for v in tickets %}
+<section class="card">
+  <strong>{{ v.t.ticket_id }}</strong> · {{ v.t.channel }} · {{ v.t.created_at[:16]|replace("T", " ") }} · <a href="/?q={{ v.t.customer_phone }}">{{ v.t.customer_phone }}</a>
+  {% if v.t.customer_phone in repeat %}<span class="flag">{{ repeat[v.t.customer_phone] }} open tickets</span>{% endif %}
+  <p>“{{ v.t.message }}”</p>
+  {% if v.latest %}<p class="muted">Latest order {{ 'before this ticket' if v.latest.created_at <= v.t.created_at }}: {{ v.latest.order_id }}, {{ v.latest.status }}, placed {{ v.latest.created_at[:10] }}, {{ v.latest["items"] }}
+    {% if is_overdue(v.latest) %}<span class="flag">over 7 days</span>{% endif %}</p>
+  {% else %}<p class="muted">No orders for this phone number.</p>{% endif %}
+  {% for x in v.others %}<p class="muted">Also not delivered: {{ x.o.order_id }}, {{ x.o.status }}, placed {{ x.o.created_at[:10] }}
+    {% if is_overdue(x.o) %}<span class="flag">over 7 days</span>{% endif %}
+    <button type="button" class="plain use" data-reply="{{ x.reply }}">Use reply for this order</button></p>{% endfor %}
+  <form method="post" action="/tickets/{{ v.t.ticket_id }}/reply">
+    <textarea name="reply" aria-label="Reply to {{ v.t.ticket_id }}" required>{{ v.reply }}</textarea>
+    <button type="button" class="plain copy">Copy</button> <button>Save and close ticket</button>
+  </form>
+</section>
+{% else %}<p class="card">No open tickets.</p>{% endfor %}
+</main>
+<script>
+document.addEventListener("click", async (e) => {
+  const box = e.target.closest("section")?.querySelector("textarea");
+  if (e.target.matches(".use")) box.value = e.target.dataset.reply;
+  if (e.target.matches(".copy")) { await navigator.clipboard.writeText(box.value); e.target.textContent = "Copied"; }
+});
+</script>
+</body></html>
