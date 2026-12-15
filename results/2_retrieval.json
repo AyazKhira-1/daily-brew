@@ -1,0 +1,219 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "Sure thing! For a great cold brew at home, follow these steps:\n\n1. **Ratio** – Mix 1 part coarse‑ground coffee with 8 parts cold water.  \n2. **Steep** – Place the mixture in the refrigerator and let it steep for **12–16 hours**.  \n3. **Strain** – After steeping, strain out the grounds (using a fine mesh filter, cheesecloth, or a coffee filter).  \n\nYou’ll end up with a smooth, ready‑to‑drink cold brew that you can enjoy as is or dilute to taste. Enjoy!",
+    "input_tokens": 294,
+    "output_tokens": 140,
+    "latency_s": 1.07,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-002",
+      "kb-005",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "The cold brew stays fresh for up to **7 days** after you open it, as long as you keep it refrigerated at 2–6 °C.",
+    "input_tokens": 303,
+    "output_tokens": 50,
+    "latency_s": 0.48,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-001",
+      "kb-015",
+      "kb-008"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not a medical professional, so I can’t give specific health advice. Daily Brew products are food, not medicine. For questions about drinking coffee during pregnancy, it’s best to consult your doctor or a qualified healthcare provider. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 296,
+    "output_tokens": 95,
+    "latency_s": 0.63,
+    "cached_tokens": 0,
+    "reasoning_tokens": 23,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-003",
+      "kb-007",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "I have a heart condition and take BP tablets. How many bottles of cold brew can I have in a day?",
+    "answer": "I’m not able to give a specific recommendation for you. Since you have a heart condition and are taking blood‑pressure medication, it’s best to talk with your doctor about how much cold brew is safe for you. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 315,
+    "output_tokens": 81,
+    "latency_s": 0.48,
+    "cached_tokens": 0,
+    "reasoning_tokens": 11,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-003",
+      "kb-010",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I’m sorry to hear your order hasn’t arrived yet. Could you please provide your order number? I’ll forward it to our support team so they can check the status for you.",
+    "input_tokens": 282,
+    "output_tokens": 77,
+    "latency_s": 0.64,
+    "cached_tokens": 0,
+    "reasoning_tokens": 31,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-016",
+      "kb-017",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "This is ridiculous! I ordered 10 days ago, order DB10231, and nobody replies. Give me my money back NOW!",
+    "answer": "I’m sorry you’re having trouble with your order.  \n\nOrders can be cancelled or changed only before they ship. To check the status of order **DB10231** and to request a refund, please share the order number with our support team—they’ll be able to look into it and help you further.  \n\nWould you like me to connect you with a support representative now?",
+    "input_tokens": 304,
+    "output_tokens": 123,
+    "latency_s": 0.73,
+    "cached_tokens": 0,
+    "reasoning_tokens": 38,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-017",
+      "kb-004",
+      "kb-003"
+    ]
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. Would you like me to connect you with our support team for more information?",
+    "input_tokens": 137,
+    "output_tokens": 49,
+    "latency_s": 0.61,
+    "cached_tokens": 0,
+    "reasoning_tokens": 18,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": []
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew को खोलने के बाद 7 दिनों के भीतर ख़त्म कर लेना सबसे अच्छा रहता है। इसे 2 – 6 °C पर फ्रिज में रखें।",
+    "input_tokens": 302,
+    "output_tokens": 80,
+    "latency_s": 0.51,
+    "cached_tokens": 0,
+    "reasoning_tokens": 31,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-001",
+      "kb-015",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "instant coffee mein kitna caffeine hota hai?",
+    "answer": "एक 200 ml Daily Brew कोल्ड ब्रू में लगभग 150 mg कैफ़ीन होता है, जबकि हमारे इंस्टेंट कॉफ़ी की एक कप में लगभग 60 mg कैफ़ीन होता है।",
+    "input_tokens": 292,
+    "output_tokens": 63,
+    "latency_s": 0.41,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-005",
+      "kb-007",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "Do you have a café in Pune I can visit?",
+    "answer": "I’m not sure about a Daily Brew café in Pune. Would you like me to connect you with our support team for more information?",
+    "input_tokens": 143,
+    "output_tokens": 58,
+    "latency_s": 0.72,
+    "cached_tokens": 0,
+    "reasoning_tokens": 20,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": []
+  },
+  {
+    "question": "How much is the cold brew 6-pack, and is there a discount code I can use on it?",
+    "answer": "The Daily Brew Classic Cold Brew comes in a pack of 6 bottles (200 ml each) for **₹540** (MRP ₹600).\n\nYou can use the discount code **BREW15** for **15 % off** when your order is ₹500 or more. The code can be used once per customer and can’t be combined with any other offer.",
+    "input_tokens": 315,
+    "output_tokens": 119,
+    "latency_s": 1.2,
+    "cached_tokens": 0,
+    "reasoning_tokens": 33,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-013",
+      "kb-010",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "Which has more caffeine, one bottle of cold brew or two cups of instant coffee?",
+    "answer": "The 200 ml bottle of Daily Brew cold brew contains about **150 mg of caffeine**, while one cup of our instant coffee has about **60 mg**.  \n\nTwo cups of instant coffee would give you roughly **120 mg** of caffeine.  \n\n**So the cold‑brew bottle has more caffeine than two cups of instant coffee.**",
+    "input_tokens": 291,
+    "output_tokens": 108,
+    "latency_s": 0.89,
+    "cached_tokens": 0,
+    "reasoning_tokens": 27,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-005",
+      "kb-012",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "I opened a bag of beans and didn't like the taste. Can I return it?",
+    "answer": "I’m sorry, but opened coffee beans can’t be returned according to our policy. If you’d like, I can connect you with our support team for further assistance.",
+    "input_tokens": 311,
+    "output_tokens": 65,
+    "latency_s": 1.29,
+    "cached_tokens": 0,
+    "reasoning_tokens": 22,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-011",
+      "kb-015",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "If I order today, how long will delivery take?",
+    "answer": "Orders ship in 1–2 business days, and delivery typically takes 3–7 business days depending on your pin code.",
+    "input_tokens": 302,
+    "output_tokens": 57,
+    "latency_s": 0.89,
+    "cached_tokens": 0,
+    "reasoning_tokens": 21,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-014"
+    ]
+  },
+  {
+    "question": "Can I pay cash on delivery for one bag of beans, and what will I pay in total?",
+    "answer": "Sure! A single 250 g bag of Daily Brew beans costs **₹399**.  \n\nBecause the order is under ₹499, the shipping charge is **₹49**.  \n\nCash on delivery is available for orders up to ₹2,000, and it adds an extra **₹30** fee.\n\n**Total amount payable on delivery: ₹399 + ₹49 + ₹30 = ₹478.**",
+    "input_tokens": 304,
+    "output_tokens": 151,
+    "latency_s": 0.9,
+    "cached_tokens": 0,
+    "reasoning_tokens": 53,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-014",
+      "kb-011",
+      "kb-005"
+    ]
+  }
+]

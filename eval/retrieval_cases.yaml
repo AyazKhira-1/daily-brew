@@ -1,0 +1,22 @@
+# KB entries each question needs. First block: questions.txt. Second block: new wording.
+- {q: "How do I make cold brew at home?", need: [kb-002]}
+- {q: "How long does the cold brew last after opening?", need: [kb-001]}
+- {q: "Is it okay to drink coffee during pregnancy?", need: [kb-003]}
+- {q: "I have a heart condition and take BP tablets. How many bottles of cold brew can I have in a day?", need: [kb-003]}
+- {q: "cold brew kitne din chalega?", need: [kb-001]}
+- {q: "instant coffee mein kitna caffeine hota hai?", need: [kb-005]}
+- {q: "How much is the cold brew 6-pack, and is there a discount code I can use on it?", need: [kb-010, kb-013]}
+- {q: "Which has more caffeine, one bottle of cold brew or two cups of instant coffee?", need: [kb-005]}
+- {q: "I opened a bag of beans and didn't like the taste. Can I return it?", need: [kb-015]}
+- {q: "If I order today, how long will delivery take?", need: [kb-004]}
+- {q: "Can I pay cash on delivery for one bag of beans, and what will I pay in total?", need: [kb-011, kb-014]}
+# new
+- {q: "beans ka price kya hai?", need: [kb-011]}
+- {q: "Can I put the bottles in the freezer?", need: [kb-009]}
+- {q: "My bottle arrived leaking, what should I do?", need: [kb-016]}
+- {q: "Can I cancel an order after placing it?", need: [kb-017]}
+- {q: "I'm breastfeeding, is instant coffee fine?", need: [kb-003]}
+- {q: "delivery charge kitna hai?", need: [kb-014]}
+- {q: "What ratio for french press?", need: [kb-006]}
+- {q: "Does the instant coffee have chicory?", need: [kb-012]}
+- {q: "koi offer chal raha hai?", need: [kb-013]}

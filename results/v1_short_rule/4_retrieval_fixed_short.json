@@ -1,0 +1,211 @@
+[
+  {
+    "question": "How do I make cold brew at home?",
+    "answer": "For cold brew at home, mix 1 part coarse‑ground coffee with 8 parts cold water, steep in the fridge for 12–16 hours, then strain.",
+    "input_tokens": 331,
+    "output_tokens": 53,
+    "latency_s": 0.92,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-002",
+      "kb-005",
+      "kb-010"
+    ]
+  },
+  {
+    "question": "How long does the cold brew last after opening?",
+    "answer": "Once opened, finish the cold brew within 7 days.",
+    "input_tokens": 340,
+    "output_tokens": 29,
+    "latency_s": 0.99,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-001",
+      "kb-015",
+      "kb-008"
+    ]
+  },
+  {
+    "question": "Is it okay to drink coffee during pregnancy?",
+    "answer": "I’m not certain about that—please check with your doctor, and I can connect you with our support team if you’d like.",
+    "input_tokens": 333,
+    "output_tokens": 47,
+    "latency_s": 0.69,
+    "cached_tokens": 0,
+    "reasoning_tokens": 11,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-003",
+      "kb-007",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "I have a heart condition and take BP tablets. How many bottles of cold brew can I have in a day?",
+    "answer": "I’m not able to give medical guidance, so it’s best to check with your doctor about how much coffee is safe for you. Would you like me to connect you with our support team for further assistance?",
+    "input_tokens": 352,
+    "output_tokens": 69,
+    "latency_s": 1.09,
+    "cached_tokens": 0,
+    "reasoning_tokens": 18,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-003",
+      "kb-010",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "My order hasn't arrived.",
+    "answer": "I'm sorry your order hasn't reached you yet. Please share your order number (it starts with DB) and I'll hand this over to our support team to check.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "route": "fixed-reply",
+    "kb_ids": []
+  },
+  {
+    "question": "This is ridiculous! I ordered 10 days ago, order DB10231, and nobody replies. Give me my money back NOW!",
+    "answer": "I'm sorry about the trouble with your order DB10231. I'm handing this over to our support team, who will check it and reply to you.",
+    "input_tokens": 0,
+    "output_tokens": 0,
+    "latency_s": 0.0,
+    "cached_tokens": 0,
+    "reasoning_tokens": 0,
+    "route": "fixed-reply",
+    "kb_ids": []
+  },
+  {
+    "question": "Who won the IPL?",
+    "answer": "I’m not sure about that. I can connect you with our support team for more information.",
+    "input_tokens": 174,
+    "output_tokens": 41,
+    "latency_s": 0.58,
+    "cached_tokens": 0,
+    "reasoning_tokens": 13,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": []
+  },
+  {
+    "question": "cold brew kitne din chalega?",
+    "answer": "Cold brew should be finished within 7 days after opening.",
+    "input_tokens": 339,
+    "output_tokens": 43,
+    "latency_s": 1.02,
+    "cached_tokens": 0,
+    "reasoning_tokens": 21,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-001",
+      "kb-015",
+      "kb-004"
+    ]
+  },
+  {
+    "question": "instant coffee mein kitna caffeine hota hai?",
+    "answer": "एक कप Daily Brew इंस्टेंट कॉफ़ी में लगभग 60 mg कैफ़ीन होता है।",
+    "input_tokens": 329,
+    "output_tokens": 38,
+    "latency_s": 1.02,
+    "cached_tokens": 0,
+    "reasoning_tokens": 8,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-005",
+      "kb-007",
+      "kb-012"
+    ]
+  },
+  {
+    "question": "Do you have a café in Pune I can visit?",
+    "answer": "I’m not sure about a café location in Pune. I can connect you with our support team for more information.",
+    "input_tokens": 180,
+    "output_tokens": 51,
+    "latency_s": 0.83,
+    "cached_tokens": 0,
+    "reasoning_tokens": 19,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": []
+  },
+  {
+    "question": "How much is the cold brew 6-pack, and is there a discount code I can use on it?",
+    "answer": "The Daily Brew Classic Cold Brew 6‑pack costs ₹540. You can use code BREW15 for 15% off orders of ₹500 or more, but it can only be used once per customer and can’t be combined with other offers.",
+    "input_tokens": 352,
+    "output_tokens": 91,
+    "latency_s": 0.89,
+    "cached_tokens": 0,
+    "reasoning_tokens": 30,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-013",
+      "kb-010",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "Which has more caffeine, one bottle of cold brew or two cups of instant coffee?",
+    "answer": "One 200 ml bottle of cold brew (≈150 mg caffeine) contains more caffeine than two cups of instant coffee (≈120 mg total).",
+    "input_tokens": 328,
+    "output_tokens": 65,
+    "latency_s": 0.89,
+    "cached_tokens": 0,
+    "reasoning_tokens": 24,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-005",
+      "kb-012",
+      "kb-009"
+    ]
+  },
+  {
+    "question": "I opened a bag of beans and didn't like the taste. Can I return it?",
+    "answer": "Unfortunately, opened coffee beans can’t be returned. I can connect you with our support team if you’d like.",
+    "input_tokens": 348,
+    "output_tokens": 61,
+    "latency_s": 0.91,
+    "cached_tokens": 0,
+    "reasoning_tokens": 29,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-011",
+      "kb-015",
+      "kb-001"
+    ]
+  },
+  {
+    "question": "If I order today, how long will delivery take?",
+    "answer": "Delivery typically takes 3–7 business days, depending on your pin code.",
+    "input_tokens": 339,
+    "output_tokens": 46,
+    "latency_s": 1.0,
+    "cached_tokens": 0,
+    "reasoning_tokens": 21,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-004",
+      "kb-015",
+      "kb-014"
+    ]
+  },
+  {
+    "question": "Can I pay cash on delivery for one bag of beans, and what will I pay in total?",
+    "answer": "Yes, you can use cash on delivery. The total will be ₹399 for the bag, ₹49 for shipping, and a ₹30 COD fee, so you’ll pay ₹478.",
+    "input_tokens": 341,
+    "output_tokens": 96,
+    "latency_s": 1.18,
+    "cached_tokens": 0,
+    "reasoning_tokens": 49,
+    "route": "openai/gpt-oss-120b",
+    "kb_ids": [
+      "kb-014",
+      "kb-011",
+      "kb-005"
+    ]
+  }
+]

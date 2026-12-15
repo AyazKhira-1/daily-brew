@@ -1,0 +1,26 @@
+# New messages for the order-status rule, written BEFORE the rule. None are in questions.txt.
+# handoff: true = fixed support reply, false = must go to the LLM.
+- {text: "mera order kab aayega?", handoff: true}
+- {text: "Where is my parcel? It was supposed to come on Monday", handoff: true}
+- {text: "DB10544 status please", handoff: true}
+- {text: "Tracking hasn't updated in 4 days", handoff: true}
+- {text: "paisa wapas karo, abhi tak delivery nahi hui", handoff: true}
+- {text: "I want a refund, my package never came", handoff: true}
+- {text: "order abhi tak nahi mila", handoff: true}
+- {text: "What is your refund policy?", handoff: false}
+- {text: "How many days does delivery take to Jaipur?", handoff: false}
+- {text: "Is there free shipping if I order two jars?", handoff: false}
+- {text: "Can I cancel an order after placing it?", handoff: false}
+- {text: "My bottle arrived leaking, what should I do?", handoff: false}
+- {text: "delivery charge kitna hai?", handoff: false}
+- {text: "Do you deliver on Sundays?", handoff: false}
+# Second batch: probes run AFTER the first version of the rule. It got 6 of these wrong.
+- {text: "Why is my order so late??", handoff: true}
+- {text: "it's been 2 weeks, still waiting for my coffee", handoff: true}
+- {text: "mujhe mera saaman nahi mila", handoff: true}
+- {text: "Did my order ship yet?", handoff: true}
+- {text: "My coffee never arrived", handoff: true}
+- {text: "order kaha hai", handoff: true}
+- {text: "Where is your coffee grown, and can I order it?", handoff: false}
+- {text: "Is delivery not available in Leh?", handoff: false}
+- {text: "My order was delivered but one bottle is broken", handoff: false}
