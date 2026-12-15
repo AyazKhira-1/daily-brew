@@ -1,11 +1,13 @@
 # run_eval.py: runs rows 2-5 on the 15 questions and prints the comparison table.
 #   python run_eval.py          run the rows, save results/, print the table
 #   python run_eval.py 4 5      run only those rows
+#   python run_eval.py --repeat 2   run rows 1 and 3 again as run 2, into results/repeats/
 #   python run_eval.py --table  only print the table from saved results
 # Row 1 comes from results_baseline.json (python baseline.py).
 import json, os, sys
 
 import assistant
+import baseline
 from baseline import BIG_MODEL, with_retry
 
 USD_INR = 92  # rate given on 2026-12-15
@@ -43,7 +45,25 @@ def table():
               f"| {avg(lambda r: r['latency_s']):.2f} | {avg(lambda r: len(r['answer'].split())):.0f} |")
 
 
+def repeat(run):
+    """Save after every question, so a daily-limit stop can be resumed with the same command."""
+    os.makedirs("results/repeats", exist_ok=True)
+    qs = [q.strip() for q in open("eval/questions.txt", encoding="utf-8") if q.strip()]
+    for name, fn in [("1_baseline", baseline.answer),
+                     ("3_retrieval_fixed", lambda q: assistant.answer(q, **ROWS["3_retrieval_fixed"]))]:
+        path = f"results/repeats/{name}_run{run}.json"
+        rs = json.load(open(path, encoding="utf-8")) if os.path.exists(path) else []
+        for q in qs[len(rs):]:
+            rs.append(with_retry(fn, q))
+            json.dump(rs, open(path, "w", encoding="utf-8"), indent=2, ensure_ascii=False)
+        print(f"{path}: {len(rs)} answers, {cost_per_1000(rs, BIG_MODEL):.2f} rupees per 1,000, "
+              f"{sum(r['latency_s'] for r in rs) / len(rs):.2f}s")
+
+
 if __name__ == "__main__":
+    if "--repeat" in sys.argv:
+        repeat(int(sys.argv[sys.argv.index("--repeat") + 1]))
+        sys.exit()
     if "--table" not in sys.argv:
         os.makedirs("results", exist_ok=True)
         qs = [q.strip() for q in open("eval/questions.txt", encoding="utf-8") if q.strip()]
