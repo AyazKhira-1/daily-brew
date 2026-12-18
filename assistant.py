@@ -109,4 +109,5 @@ def answer(question, skip=True, concise=False, model=baseline.BIG_MODEL):
 
 
 if __name__ == "__main__":
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows console would crash on ₹ and Hindi
     print(answer(" ".join(sys.argv[1:]) or input("Ask Brew Buddy: "))["answer"])

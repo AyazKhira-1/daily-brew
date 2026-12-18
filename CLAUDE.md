@@ -6,6 +6,7 @@ Made-up D2C coffee brand. Part B: make the Brew Buddy assistant cheaper without 
 - `kb/kb.yaml`: knowledge base. `baseline.py` reads every file in `kb/`, so put nothing else there.
 - `baseline.py`: starter code and the Groq call. `assistant.py`: the cheaper version, imports from it.
 - `run_eval.py`: runs and compares versions. `results/`: saved answers.
+- `judge.py`: LLM judge (qwen) marks saved answers; `results/judge/`. Hand marks stay official.
 - `eval/`: questions, expected answers, rule and retrieval cases.
 - `support/`: Flask + SQLite tool. `data/`: its CSV files.
 - `tests/`: free offline checks.

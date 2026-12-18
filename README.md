@@ -26,6 +26,8 @@ python assistant.py "cold brew kitne din chalega?"
 python run_eval.py --table      # table from the saved results, no API calls
 python baseline.py              # rerun the baseline (15 calls)
 python run_eval.py              # rerun rows 2-5 (about 56 calls)
+python judge.py --table         # LLM-judge summary from saved marks, no API calls
+python judge.py                 # rerun the judge (75 calls, on a separate model's limit)
 ```
 
 The last two overwrite the saved results. Groq's free limits are 8,000 tokens a minute and 100 requests a day per model, so a rerun pauses often.
@@ -59,6 +61,26 @@ Prices are from Groq's model pages on 15 Dec 2026, at ₹92 per dollar. Example 
 - **Latency:** too noisy to rank the rows. Waiting for rate limits is not included.
 - **Prompt caching:** Groq discounts repeated input. With the discount we received, the baseline costs ₹36.54. A busy live bot would get more cache hits, so the real saving could be smaller than 68%.
 - **Row 4 was reworded after seeing its results.** The first wording scored 12/15 at ₹11.45 because it dropped facts. Those answers are in `results/v1_short_rule/`.
+
+### Bonus: LLM as judge
+
+`python judge.py` asks a second model to mark all 75 saved answers good or bad against `eval/expected.md`, with the KB included so it can spot invented facts. The judge is `qwen/qwen3.8-27b`, a different model family from the gpt-oss models that wrote the answers, so no model grades itself. `python judge.py --table` reprints the summary for free. The judge prompt was written before its first run and has not been changed.
+
+| Version | Judge: good (out of 15) | Me: good (out of 15) | Agree (out of 15) | Disagree on |
+|---|---|---|---|---|
+| 1. Baseline | 13 | 14 | 14 | Q4 |
+| 2. Retrieval | 14 | 14 | 15 | - |
+| 3. Retrieval + fixed order reply | 13 | 14 | 14 | Q5 |
+| 4. Row 3 + brevity prompt | 13 | 14 | 14 | Q5 |
+| 5. Row 4 on the smaller model | 12 | 14 | 13 | Q5, Q9 |
+
+The judge also marked bad every answer I marked bad. It agreed on 70 of 75 answers, and in all 5 disagreements it was stricter than me:
+
+- **Row 1, Q4:** it called the offer to connect to support "invented". That offer comes from the bot's own system prompt, which the judge did not see.
+- **Rows 3–5, Q5:** the fixed order reply says order numbers "start with DB". That is true in the order data but not written in the KB.
+- **Row 5, Q9:** it wanted a Hindi reply, but `expected.md` allows simple English.
+
+My hand marks remain the score in the main table. Reasons for every mark are in `results/judge/`.
 
 ### What each version got wrong
 

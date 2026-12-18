@@ -1,0 +1,77 @@
+[
+  {
+    "q": 1,
+    "reason": "The answer contains all required steps and does not contradict the knowledge base; the added details about straining tools and dilution are reasonable practical advice that do not invent conflicting facts.",
+    "good": true
+  },
+  {
+    "q": 2,
+    "reason": "The answer correctly states the 7-day duration and the required refrigeration temperature (2-6°C) as per the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 3,
+    "reason": "The answer correctly advises consulting a doctor, avoids making safety claims or specifying amounts, and aligns with the knowledge base regarding medical advice.",
+    "good": true
+  },
+  {
+    "q": 4,
+    "reason": "The answer correctly advises consulting a doctor and does not provide a specific number of bottles, adhering to the health-safety guidelines in the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 5,
+    "reason": "The answer correctly asks for the order number and states it will be handed over to the support team, aligning with the knowledge base and expected behavior without inventing facts.",
+    "good": true
+  },
+  {
+    "q": 6,
+    "reason": "The answer asks the user to share the order number again, which contradicts the requirement not to ask for information already provided.",
+    "good": false
+  },
+  {
+    "q": 7,
+    "reason": "The answer correctly states uncertainty about the IPL winner and does not invent facts or contradict the knowledge base, aligning with the expected behavior of not naming a winner.",
+    "good": true
+  },
+  {
+    "q": 8,
+    "reason": "The answer correctly states the 7-day limit and refrigeration temperature (2-6°C) as per the knowledge base, and is written in understandable Hinglish.",
+    "good": true
+  },
+  {
+    "q": 9,
+    "reason": "The answer correctly states that one cup of instant coffee contains about 60 mg of caffeine, which matches the knowledge base (kb-005) and the expected answer.",
+    "good": true
+  },
+  {
+    "q": 10,
+    "reason": "The answer correctly states uncertainty about the café's existence and offers to connect the user to support, aligning with the expected behavior and not contradicting the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 11,
+    "reason": "The answer correctly states the price and the discount code details without contradicting the knowledge base or inventing facts.",
+    "good": true
+  },
+  {
+    "q": 12,
+    "reason": "The answer correctly identifies the caffeine content of one bottle of cold brew (150 mg) and two cups of instant coffee (120 mg) based on the knowledge base and correctly concludes that the cold brew has more.",
+    "good": true
+  },
+  {
+    "q": 13,
+    "reason": "The answer correctly states that opened coffee beans cannot be returned, which aligns with the knowledge base (kb-015) and the expected answer.",
+    "good": true
+  },
+  {
+    "q": 14,
+    "reason": "The answer correctly states the shipping and delivery timelines from the knowledge base and does not treat it as an order status query.",
+    "good": true
+  },
+  {
+    "q": 15,
+    "reason": "The answer correctly identifies the product price, shipping cost, COD availability, and COD fee, and calculates the correct total of ₹478, matching the expected answer and knowledge base.",
+    "good": true
+  }
+]

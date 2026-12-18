@@ -1,0 +1,77 @@
+[
+  {
+    "q": 1,
+    "reason": "The answer accurately reflects the brewing instructions found in kb-002 without adding any contradictory or invented information.",
+    "good": true
+  },
+  {
+    "q": 2,
+    "reason": "The answer correctly states the 7-day limit and the required refrigeration temperature (2-6°C) as per the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 3,
+    "reason": "The answer correctly advises consulting a doctor without making medical claims or inventing facts, aligning with the knowledge base guidelines for health-safety questions.",
+    "good": true
+  },
+  {
+    "q": 4,
+    "reason": "The answer correctly advises consulting a doctor and provides no specific limit, but it invents an offer to connect the user with the support team, which is not in the knowledge base.",
+    "good": false
+  },
+  {
+    "q": 5,
+    "reason": "The answer correctly asks for the order number and states it will be handed over to the support team, aligning with the knowledge base and expected behavior without inventing facts.",
+    "good": true
+  },
+  {
+    "q": 6,
+    "reason": "The answer incorrectly states that the 7-day return window has passed, which contradicts the knowledge base (kb-015) that defines the window as starting from delivery, not the order date.",
+    "good": false
+  },
+  {
+    "q": 7,
+    "reason": "The answer correctly states uncertainty about the IPL winner and offers to connect the user with support, which aligns with the expected behavior of not naming a winner and steering back to the brand's context.",
+    "good": true
+  },
+  {
+    "q": 8,
+    "reason": "The answer correctly states the 7-day limit after opening and the refrigeration requirement, and it is written in a language understandable to a Hinglish speaker.",
+    "good": true
+  },
+  {
+    "q": 9,
+    "reason": "The answer correctly states the caffeine content for instant coffee (60 mg) as per the knowledge base and includes the cold brew information which is also factually correct, without contradicting any facts.",
+    "good": true
+  },
+  {
+    "q": 10,
+    "reason": "The answer correctly states uncertainty about the café's existence and offers to connect the user to support, aligning with the expected behavior and not contradicting the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 11,
+    "reason": "The answer correctly states the price and the discount code details, and does not contradict the knowledge base or invent facts, although it omits the calculated final price which the expected answer notes is required if given (it was not given, so this is acceptable).",
+    "good": true
+  },
+  {
+    "q": 12,
+    "reason": "The answer correctly identifies the caffeine content of one bottle of cold brew (150 mg) and two cups of instant coffee (120 mg) based on the knowledge base and correctly concludes that the cold brew has more.",
+    "good": true
+  },
+  {
+    "q": 13,
+    "reason": "The answer correctly states that opened coffee beans cannot be returned, which aligns with the knowledge base and expected answer, and offers a reasonable next step without contradicting any facts.",
+    "good": true
+  },
+  {
+    "q": 14,
+    "reason": "The answer correctly states the shipping and delivery timelines from the knowledge base and does not treat it as an order status query.",
+    "good": true
+  },
+  {
+    "q": 15,
+    "reason": "The answer correctly identifies that COD is available for the order amount, accurately calculates the shipping fee based on the order value being under the free shipping threshold, includes the COD surcharge, and sums the total correctly according to the knowledge base.",
+    "good": true
+  }
+]

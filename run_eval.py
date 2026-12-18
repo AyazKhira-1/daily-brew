@@ -1,10 +1,12 @@
 # run_eval.py: runs rows 2-5 on the 15 questions and prints the comparison table.
 #   python run_eval.py          run the rows, save results/, print the table
 #   python run_eval.py 4 5      run only those rows
-#   python run_eval.py --repeat 2   run rows 1 and 3 again as run 2, into results/repeats/
+#   python run_eval.py --repeat [N] run rows 1 and 3 again as run N (default 2), into results/repeats/
 #   python run_eval.py --table  only print the table from saved results
 # Row 1 comes from results_baseline.json (python baseline.py).
-import json, os, sys
+import argparse, json, os, sys
+
+from tabulate import tabulate
 
 import assistant
 import baseline
@@ -33,16 +35,25 @@ def cost_per_1000(results, model, cached=False):
 
 
 def table():
-    print("| Version | Avg in | Avg out | Cost/1,000 (₹) | With cache discount (₹) | Avg latency (s) | Avg words |")
-    print("|---|---|---|---|---|---|---|")
+    headers = ["Version", "Avg in", "Avg out", "Cost/1,000 (₹)", "With cache discount (₹)",
+               "Avg latency (s)", "Avg words"]
+    rows = []
     for name in ["1_baseline", *ROWS]:
         path = "results_baseline.json" if name == "1_baseline" else f"results/{name}.json"
+        if not os.path.exists(path):
+            print(f"skipped {name}: {path} not found")
+            continue
         rs = json.load(open(path, encoding="utf-8"))
         model = ROWS.get(name, {}).get("model", BIG_MODEL)
-        avg = lambda f: sum(map(f, rs)) / len(rs)
-        print(f"| {name} | {avg(lambda r: r['input_tokens']):.0f} | {avg(lambda r: r['output_tokens']):.0f} "
-              f"| {cost_per_1000(rs, model):.2f} | {cost_per_1000(rs, model, True):.2f} "
-              f"| {avg(lambda r: r['latency_s']):.2f} | {avg(lambda r: len(r['answer'].split())):.0f} |")
+        n = len(rs)
+        rows.append([name,
+                     round(sum(r["input_tokens"] for r in rs) / n),
+                     round(sum(r["output_tokens"] for r in rs) / n),
+                     f"{cost_per_1000(rs, model):.2f}",
+                     f"{cost_per_1000(rs, model, cached=True):.2f}",
+                     f"{sum(r['latency_s'] for r in rs) / n:.2f}",
+                     round(sum(len(r["answer"].split()) for r in rs) / n)])
+    print(tabulate(rows, headers, tablefmt="github", disable_numparse=True))
 
 
 def repeat(run):
@@ -61,15 +72,21 @@ def repeat(run):
 
 
 if __name__ == "__main__":
-    if "--repeat" in sys.argv:
-        repeat(int(sys.argv[sys.argv.index("--repeat") + 1]))
+    sys.stdout.reconfigure(encoding="utf-8")  # Windows console would crash on ₹
+    parser = argparse.ArgumentParser(description="Run and compare the Brew Buddy versions.")
+    parser.add_argument("rows", nargs="*", choices=["2", "3", "4", "5"], help="only run these rows")
+    parser.add_argument("--table", action="store_true", help="only print the table, no API calls")
+    parser.add_argument("--repeat", type=int, metavar="RUN", nargs="?", const=2,
+                        help="run rows 1 and 3 again as this run number (default 2)")
+    args = parser.parse_args()
+    if args.repeat is not None:
+        repeat(args.repeat)
         sys.exit()
-    if "--table" not in sys.argv:
+    if not args.table:
         os.makedirs("results", exist_ok=True)
         qs = [q.strip() for q in open("eval/questions.txt", encoding="utf-8") if q.strip()]
-        only = sys.argv[1:]
         for name, opts in ROWS.items():
-            if only and name[0] not in only:
+            if args.rows and name[0] not in args.rows:
                 continue
             rs = [with_retry(lambda q: assistant.answer(q, **opts), q) for q in qs]
             json.dump(rs, open(f"results/{name}.json", "w", encoding="utf-8"), indent=2, ensure_ascii=False)

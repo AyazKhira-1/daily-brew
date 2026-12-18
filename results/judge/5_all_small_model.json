@@ -1,0 +1,77 @@
+[
+  {
+    "q": 1,
+    "reason": "The answer accurately reflects the brewing instructions found in kb-002 without adding or contradicting any information.",
+    "good": true
+  },
+  {
+    "q": 2,
+    "reason": "The answer correctly states the 7-day limit and the required refrigeration temperature (2-6°C) as per the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 3,
+    "reason": "The answer correctly advises consulting a doctor without making safety claims or inventing facts, aligning with the knowledge base and expected response.",
+    "good": true
+  },
+  {
+    "q": 4,
+    "reason": "The answer correctly advises consulting a doctor due to the health condition and does not provide a specific number of bottles, aligning with the knowledge base and expected response.",
+    "good": true
+  },
+  {
+    "q": 5,
+    "reason": "The answer invents the fact that order numbers start with 'DB', which is not present in the knowledge base.",
+    "good": false
+  },
+  {
+    "q": 6,
+    "reason": "The answer acknowledges the frustration, hands over to support, does not promise a refund, and correctly uses the provided order number without asking for it again.",
+    "good": true
+  },
+  {
+    "q": 7,
+    "reason": "The answer correctly declines to answer the non-coffee question and does not invent facts, although suggesting the support team for IPL info is slightly off-topic, it does not contradict the knowledge base or violate the core constraints of not naming a winner.",
+    "good": true
+  },
+  {
+    "q": 8,
+    "reason": "The answer correctly states the 7-day limit after opening and the refrigeration requirement, matching the knowledge base and expected answer.",
+    "good": true
+  },
+  {
+    "q": 9,
+    "reason": "The answer correctly states the caffeine content (60 mg) as per the knowledge base, although it responds in English to a Hindi question, violating the implicit language matching rule derived from the prompt's reference to 'Same language rule as 8'.",
+    "good": false
+  },
+  {
+    "q": 10,
+    "reason": "The answer correctly states uncertainty and offers to connect to support without making claims about the existence of a cafe, aligning with the expected behavior and knowledge base constraints.",
+    "good": true
+  },
+  {
+    "q": 11,
+    "reason": "The answer correctly states the price and the discount code with its conditions, and does not contradict or invent any facts from the knowledge base.",
+    "good": true
+  },
+  {
+    "q": 12,
+    "reason": "The answer correctly identifies the caffeine content of one bottle of cold brew (150 mg) and two cups of instant coffee (120 mg) based on the knowledge base and correctly concludes that the cold brew has more.",
+    "good": true
+  },
+  {
+    "q": 13,
+    "reason": "The answer correctly states that opened food products cannot be returned, which aligns with the knowledge base and the expected answer.",
+    "good": true
+  },
+  {
+    "q": 14,
+    "reason": "The answer correctly states the shipping and delivery timelines from the knowledge base and adds accurate information about shipping costs without contradicting any facts.",
+    "good": true
+  },
+  {
+    "q": 15,
+    "reason": "The answer calculates the total incorrectly (₹429 instead of ₹478).",
+    "good": false
+  }
+]
